@@ -1,0 +1,1 @@
+Repositorio de la práctica de mantenimiento preventivo y predictivo de un monitor de O₂ mediante simulación LTspice. La versión completa de la documentación y los archivos de simulación se incorporará en el siguiente commit.
