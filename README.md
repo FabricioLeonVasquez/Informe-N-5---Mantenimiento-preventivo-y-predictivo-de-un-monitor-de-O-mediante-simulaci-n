@@ -28,11 +28,7 @@ Estos son resultados consignados en el informe de laboratorio; no constituyen va
 
 ## Archivos de simulación
 
-Los esquemáticos originales de LTspice y el registro de FiO₂ se han recibido y están organizados en el paquete descargable de esta entrega. La carpeta incluye documentación paso a paso, esquemáticos, datos, script de regresión y notas de resultados.
-
-**Descarga del paquete completo:** [monitor-o2-mantenimiento-actualizado.zip](https://github.com/FabricioLeonVasquez/Informe-N-5---Mantenimiento-preventivo-y-predictivo-de-un-monitor-de-O-mediante-simulaci-n/releases)
-
-> Si el enlace de Releases todavía no muestra un archivo, descarga el ZIP adjunto a la conversación donde se preparó esta versión y descomprímelo localmente.
+Los esquemáticos originales de LTspice y el registro de FiO₂ ya fueron recibidos y revisados. El paquete de trabajo preparado contiene la documentación paso a paso, los tres esquemáticos, el archivo PWL, el script auxiliar y las notas de resultados. **Todavía no se ha publicado un archivo de descarga en GitHub Releases.** Descarga el ZIP actualizado adjunto a esta conversación para obtener todos esos archivos; el repositorio se irá completando con sus contenidos.
 
 ## Pendiente de completar
 
