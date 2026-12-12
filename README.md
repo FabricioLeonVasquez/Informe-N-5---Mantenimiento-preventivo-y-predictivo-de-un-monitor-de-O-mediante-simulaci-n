@@ -85,21 +85,18 @@ Los tres amplificadores operacionales se modelan con `UniversalOpAmp2`, con par�
 
 | Archivo | Uso |
 |---|---|
-| `simulaciones/etapa-a/ETAPA A.asc` | Verificación de los cuatro escenarios de la Etapa A. |
-| `simulaciones/etapa-b/ETAPA B.asc` | Evaluación del límite de calibración de la celda. |
-| `simulaciones/etapa-c/ETAPA C.asc` | Simulación transitoria del registro quirúrgico. |
-| `datos/caso95_fio2.txt` | Serie temporal de FiO₂ utilizada como entrada PWL en la Etapa C. |
-| `datos/historico-celda.csv` | Plantilla para registrar las mediciones históricas de sensibilidad. |
+| `ETAPA A.asc` | Verificación de los cuatro escenarios de la Etapa A. |
+| `ETAPA B.asc` | Evaluación del límite de calibración de la celda. |
+| `ETAPA C.asc` | Simulación transitoria del registro quirúrgico. |
+| `caso95_fio2.txt` | Serie temporal de FiO₂ utilizada como entrada PWL en la Etapa C. |
 
-Mantén los archivos `.asc` y el archivo `caso95_fio2.txt` en las rutas indicadas. En particular, el esquemático de la Etapa C hace referencia al archivo PWL por su nombre; si LTspice no lo encuentra, revisa la ubicación del archivo y la ruta configurada en la fuente V1.
 
 ## 4. Preparación del entorno
 
-1. Descarga o clona el repositorio y conserva su estructura de carpetas.
-2. Instala y abre LTspice.
-3. Comprueba que los cuatro archivos de datos y simulación indicados en la sección anterior estén presentes.
-4. Abre primero uno de los archivos `.asc` desde LTspice. No es necesario reconstruir el circuito desde cero: los esquemáticos contienen el modelo y las directivas de simulación.
-5. Antes de ejecutar, revisa las directivas SPICE y los parámetros visibles en el esquema. Las etapas A y B utilizan análisis de punto de operación `.op`; la Etapa C utiliza análisis transitorio `.tran`.
+1. Instala y abre LTspice.
+2. Comprueba que los cuatro archivos de datos y simulación indicados en la sección anterior estén presentes.
+3. Abre primero uno de los archivos `.asc` desde LTspice. No es necesario reconstruir el circuito desde cero: los esquemáticos contienen el modelo y las directivas de simulación.
+4. Antes de ejecutar, revisa las directivas SPICE y los parámetros visibles en el esquema. Las etapas A y B utilizan análisis de punto de operación `.op`; la Etapa C utiliza análisis transitorio `.tran`.
 
 ### Variables y nodos que se deben observar
 
@@ -207,8 +204,6 @@ En el modelo del informe, las correcciones de los equipos 3 y 4 restituyen los p
 La Etapa B estima cuándo la sensibilidad de la celda deja de poder compensarse con el ajuste máximo de ganancia disponible.
 
 ### 7.1. Registro histórico y regresión
-
-Utiliza las mediciones bimestrales de sensibilidad en aire desde el mes 0 hasta el mes 12 consignadas en la Tabla 6 del informe de laboratorio. Organiza los datos en dos columnas: tiempo de operación (meses) y sensibilidad `S` (mV).
 
 En Excel:
 
